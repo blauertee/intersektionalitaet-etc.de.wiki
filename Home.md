@@ -1,5 +1,5 @@
 ## Einen Beitrag einstellen
-1. Rechts im Menü auf **Beiträge** Klicken
+1. Links im Menü auf **Beiträge** Klicken
 2. Dann auf **Erstellen**
 3. Den [namen der Autor*in angeben](https://github.com/blauertee/intersektionalitaet-etc.de/wiki/Autor*in-richtig-angeben) (ggf Anonym) aber nicht frei lassen
 3. Mit dem Plus Icon Überschriften und Textblöcke Hinzufügen
