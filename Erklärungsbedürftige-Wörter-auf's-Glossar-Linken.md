@@ -8,5 +8,5 @@
 ## Im Beitrag
 1. Den jeweiligen Beitrag bearbeiten
 2. Das jeweilige Wort im Text markieren.
-3. Die Büroklammer am oberen Links Oben im WP Menü auswählen
+3. Die Büroklammer in der Werkzeugleiste oben auswählen
 4. In das Textfeld `./glossar#[slug]` eingeben und bestätigen
